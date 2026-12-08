@@ -1,6 +1,6 @@
 # Free AI Model Connector for Coders / Подключатель бесплатных моделей на кодеры (`FREE AI HUB`)
 
-> **Download / Скачать:** [Latest Release — `FreeAIHub-Setup.exe` (Windows 10/11)](https://github.com/smusmunrik/free-ai-model-connector/releases/latest)
+> **Channel / Канал:** [**✈ Smusmunrik Soft**](https://t.me/soft_by_smusmunrik) · **Download / Скачать:** [Latest Release — `FreeAIHub-Setup.exe` (Windows 10/11)](https://github.com/smusmunrik/free-ai-model-connector/releases/latest)
 
 **FREE AI HUB** is a zero-cost (`0 ₽` / `$0`) local OpenAI + Anthropic router (`http://127.0.0.1:8787`) that aggregates 20 free cloud AI providers, automatically selects the best model for each prompt (`vision`, `audio`, `code`, `reasoning`, `review`, `long_context`, `chat_fast`), handles automatic 429/timeout failover, tracks quotas live, and automatically syncs models into compatible AI coders.
 
@@ -35,3 +35,7 @@ Modifying, copying, decompiling, using in third-party software, redistributing, 
 **Проприетарная лицензия — Все права защищены (только для личного некоммерческого использования).**  
 В данном публичном репозитории распространяются только официальные собранные релизы; исходный код закрыт.  
 Изменение, копирование, декомпиляция, использование при разработке других приложений, перераспространение и коммерческое использование запрещены без письменного разрешения автора. Подробнее см. [LICENSE](./LICENSE).
+
+---
+
+✈ **Telegram-канал / Channel:** [Smusmunrik Soft](https://t.me/soft_by_smusmunrik)
